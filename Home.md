@@ -18,6 +18,19 @@ py -m pip install -r requirements.txt
 py itemManager.py
 ```
 
+#   ---------- Build ----------
+
+Use o comando abaixo na raiz do projeto:
+
+```
+py -m nuitka ItemManager.py ^
+ --onefile ^
+ --windows-console-mode=disable ^
+ --enable-plugin=pyqt6 ^
+ --windows-icon-from-ico="data\icon.ico" ^
+ --include-data-dir="data=data"
+```
+
 
 #   ---------- Server-Side/Client-Side ----------
 
