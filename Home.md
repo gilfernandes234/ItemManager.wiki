@@ -18,6 +18,30 @@ py -m pip install -r requirements.txt
 py itemManager.py
 ```
 
+#   ---------- Folders ----------
+```bash/Itemmanager
+├── data/
+│ ├── looktype_generator.py
+│ ├── monster_generator.py
+│ ├── datspr.py
+│ ├── spritEditor.py
+│ ├── otbReload.py
+│ ├── obdHandler.py
+│ ├── spriteOptmizer.py
+│ └── otbParser.py
+├── tools/
+│ ├── Converter.py
+│ └── ImageUpscale.py
+├── assets/
+│ ├── xml/
+│   ├── mounts.xml
+│   ├── outfits.xml
+│   ├── monsters.xml
+│   └── monsters/
+└── Itemmanager.py
+```
+
+
 #   ---------- Build ----------
 
 Use o comando abaixo na raiz do projeto:
