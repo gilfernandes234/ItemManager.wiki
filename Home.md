@@ -20,7 +20,7 @@ py itemManager.py
 
 #   ---------- Folders ----------
 ```bash/Itemmanager
-├── data/
+┌── data/
 │ ├── looktype_generator.py
 │ ├── monster_generator.py
 │ ├── datspr.py
