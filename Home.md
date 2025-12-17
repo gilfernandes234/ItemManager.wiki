@@ -42,7 +42,7 @@ py itemManager.py
 ```
 
 
-#   ---------- Build ----------
+#   ---------- Build (OPCIONAL) ----------
 
 Use o comando abaixo na raiz do projeto:
 
