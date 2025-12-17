@@ -58,7 +58,7 @@ py -m nuitka ItemManager.py ^
 
 #   ---------- Server-Side/Client-Side ----------
 
-Tibia.dat/spr download:
+- dat/spr download:
 https://downloads.ots.me/data/tibia-clients/dat_and_spr/1098.zip
 
 - Client-side:
