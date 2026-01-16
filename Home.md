@@ -10,7 +10,7 @@ Welcome to the ItemManager Install/Compiler!
 
 ```bash
 # Instalar dependências
-- Python 3.10+
+- Python 3.14+
 
 py -m pip install -r requirements.txt
 
